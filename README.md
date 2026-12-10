@@ -64,4 +64,5 @@ Desktop app using two SDRs (one transmits, one captures I/Q) to measure **path l
 Open to internships and collaborations in **software engineering (CRM/ERP, full-stack)** and **telecom / RF / IoT**.
 
 Franco Jesus Cahua Soto
+
 fcahua@unsa.edu.pe

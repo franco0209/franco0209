@@ -26,6 +26,11 @@ A private cellular network built from open-source software and low-cost hardware
 It also ships a **didactic laboratory that needs no radio**: a virtual irrigation node registers through the *real* OAI eNB into the *real* Open5GS core and sends MQTT through the actual GTP-U tunnel. You can open the UE, the RAN and the core, change the NB-IoT radio (band, PRB, NPRACH, paging) and see the modelled consequences: coverage level, repetitions, latency, energy.
 `Open5GS` `OpenAirInterface` `srsRAN` `NB-IoT` `USRP` `Docker` `FastAPI` `React` `MQTT` `ESP32`
 
+**Forks built for it** (research prototypes, not yet validated over the air with a real module):
+
+- **[oai-nbiot](https://github.com/franco0209/oai-nbiot)** — the radio side: OpenAirInterface's experimental `develop-nb-iot` branch with fixes to the S1AP decoder, the band and CRS information broadcast in MIB/SIB1, and data overwriting the NB-IoT reference signals. `C` `LTE PHY/RRC` `3GPP TS 36.211`
+- **[open5gs-nbiot](https://github.com/franco0209/open5gs-nbiot)** — the core side: Open5GS v2.7.5 with NB-IoT support in the MME (eNB marking, RAT type, NB-S1 NAS timers, PSM, eDRX, access restrictions), tested against a conformance bench. `C` `EPC/MME` `NAS`
+
 ### [Radio Link Planner](https://github.com/franco0209/radio-link-planner) — Point-to-point radio link feasibility in the browser
 Drop two sites on a map and get a plain-language verdict: **real terrain profile (Copernicus 90 m DEM), earth curvature, Fresnel zone, link budget and yearly availability**. If the link is blocked it computes how much taller the masts must be, or **proposes up to two repeater sites** and verifies each hop on the terrain. Everything runs client-side, the scenario lives in the URL, and the UI is in English, Spanish and Portuguese.
 📡 **[Live demo](https://franco0209.github.io/radio-link-planner/)**

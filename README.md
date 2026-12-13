@@ -28,7 +28,7 @@ It also ships a **didactic laboratory that needs no radio**: a virtual irrigatio
 
 **Forks built for it** (research prototypes, not yet validated over the air with a real module):
 
-- **[oai-nbiot](https://github.com/franco0209/oai-nbiot)** — the radio side: OpenAirInterface's experimental `develop-nb-iot` branch with fixes to the S1AP decoder, the band and CRS information broadcast in MIB/SIB1, and data overwriting the NB-IoT reference signals. `C` `LTE PHY/RRC` `3GPP TS 36.211`
+- **[oai-nbiot](https://github.com/franco0209/oai-nbiot)** — the radio side: OpenAirInterface's experimental `develop-nb-iot` branch with fixes to the S1AP decoder, the band and CRS information broadcast in MIB/SIB1, data overwriting the NB-IoT reference signals, and the missing in-band phase rotation (MIB, SIB1 and SIB2 decoded by an independent srsRAN receiver on a simulated radio). `C` `LTE PHY/RRC` `3GPP TS 36.211`
 - **[open5gs-nbiot](https://github.com/franco0209/open5gs-nbiot)** — the core side: Open5GS v2.7.5 with NB-IoT support in the MME (eNB marking, RAT type, NB-S1 NAS timers, PSM, eDRX, access restrictions), tested against a conformance bench. `C` `EPC/MME` `NAS`
 
 ### [Radio Link Planner](https://github.com/franco0209/radio-link-planner) — Point-to-point radio link feasibility in the browser

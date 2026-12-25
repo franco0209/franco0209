@@ -1,4 +1,4 @@
-![Franco Cahua — Telecommunications and Software Engineering](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/radio-profile.svg)
+![Hi! I amFranco — Telecommunications and Software Engineering](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/radio-profile.svg)
 
 I'm **Franco Jesus Cahua Soto**, a telecommunications and software engineering student. I build private cellular networks and tools that let you explore how signals travel, from a radio link across a mountain to a single bit inside a digital transmission.
 

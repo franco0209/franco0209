@@ -1,6 +1,6 @@
 ![Hi! I am Franco — Telecommunications and Software Engineering](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/radio-profile.svg?v=2)
 
-I'm **Franco Jesus Cahua Soto**, a telecommunications and software engineering student. I build private cellular networks and tools that let you explore how signals travel, from a radio link across a mountain to a single bit inside a digital transmission.
+I'm **Franco Jesus Cahua Soto**, a telecommunications and software engineer. I build private cellular networks and tools that let you explore how signals travel, from a radio link across a mountain to a single bit inside a digital transmission.
 
 **[Plan a radio link ↗](https://franco0209.github.io/radio-link-planner/)**　 ·　 **[Explore PDH Studio ↗](https://franco0209.github.io/pdh-studio/)**　 ·　 [Email me](mailto:fcahua@unsa.edu.pe)
 

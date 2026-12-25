@@ -1,4 +1,4 @@
-![Hi! I amFranco — Telecommunications and Software Engineering](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/radio-profile.svg)
+![Hi! I am Franco — Telecommunications and Software Engineering](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/radio-profile.svg?v=2)
 
 I'm **Franco Jesus Cahua Soto**, a telecommunications and software engineering student. I build private cellular networks and tools that let you explore how signals travel, from a radio link across a mountain to a single bit inside a digital transmission.
 
@@ -22,6 +22,8 @@ I'm rebuilding the base station from Narrowcast-NB to make it easier to run and 
 <tr>
 <td width="50%" valign="top">
 
+[![Radio link and Fresnel zone above terrain](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/terrain.svg)](https://franco0209.github.io/radio-link-planner/)
+
 ### [Radio Link Planner](https://github.com/franco0209/radio-link-planner)
 
 **Will a ridge block the link?**
@@ -32,6 +34,8 @@ Pick two sites and inspect the terrain, Fresnel clearance and link budget. If th
 
 </td>
 <td width="50%" valign="top">
+
+[![E1, E2 and E4 signals](https://raw.githubusercontent.com/franco0209/franco0209/main/assets/bits.svg)](https://franco0209.github.io/pdh-studio/)
 
 ### [PDH Studio](https://github.com/franco0209/pdh-studio)
 
